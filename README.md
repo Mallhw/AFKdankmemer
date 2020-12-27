@@ -1,0 +1,2 @@
+# AFKdankmemer
+Run and chill
